@@ -40,10 +40,10 @@ export function LivePipelineCard({ progress }: { progress: AuditProgressState })
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="font-mono text-xs font-semibold uppercase tracking-wider text-blue-900">
-            Side-by-Side Comparison Pipeline
+            ThesisLens Verification Pipeline
           </p>
-          <h2 className="mt-1 text-xl font-bold text-slate-900">
-            Generating independent solutions &amp; checking missing steps...
+          <h2 className="mt-1 text-lg font-bold text-slate-900 sm:text-xl">
+            Verifying steps, SI units, and academic claims...
           </h2>
         </div>
         <span className="rounded-full border border-blue-200 bg-blue-50 px-3 py-1 font-mono text-xs font-semibold text-blue-900">

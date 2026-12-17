@@ -503,11 +503,11 @@ export default function CheckWorkspacePage() {
       <main className="mx-auto max-w-7xl space-y-6 overflow-x-hidden px-4 py-6 sm:px-6 sm:py-8 lg:px-8">
         <div className="no-print flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h1 className="text-2xl font-bold tracking-tight text-slate-900">
-              Academic &amp; Claim Verification Workspace
+            <h1 className="text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+              Verification Workspace
             </h1>
             <p className="mt-1 text-sm text-slate-500">
-              Verify STEM calculations &amp; SI units with mathjs, audit citations against OpenAlex abstracts, and cross-check steps across two models.
+              Verify math &amp; SI units, audit citations against real abstracts, and check rubric steps.
             </p>
           </div>
           {inputCollapsed && !loading && (
@@ -606,11 +606,11 @@ export default function CheckWorkspacePage() {
             </section>
 
             {/* Card 2: Mode, Samples, Question/Draft */}
-            <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6">
-              <div className="grid grid-cols-3 gap-1 rounded-xl border border-slate-200 bg-slate-50 p-1">
+            <section className="rounded-2xl border border-slate-200 bg-white p-4 shadow-xs sm:p-6">
+              <div className="grid grid-cols-1 gap-1.5 rounded-xl border border-slate-200 bg-slate-50 p-1.5 sm:grid-cols-3">
                 {(
                   [
-                    { id: "ask", label: "Ask & Solve (STEM / Math)" },
+                    { id: "ask", label: "Solve & Verify" },
                     { id: "citations", label: "Check Citations" },
                     { id: "audit", label: "Audit My Draft" },
                   ] as const
@@ -630,9 +630,9 @@ export default function CheckWorkspacePage() {
                 ))}
               </div>
 
-              <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+              <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-xs text-slate-500">Try sample:</span>
+                  <span className="text-xs font-medium text-slate-500">Samples:</span>
                   {SAMPLE_PRESETS.map((preset) => (
                     <button
                       key={preset.id}
@@ -645,7 +645,7 @@ export default function CheckWorkspacePage() {
                   ))}
                 </div>
 
-                <div className="flex items-center gap-2">
+                <div className="flex items-center justify-between gap-2 sm:justify-end">
                   {uploadedFileName && (
                     <span className="max-w-[160px] truncate text-xs text-slate-500">
                       {uploadedFileName}
@@ -669,7 +669,7 @@ export default function CheckWorkspacePage() {
                     ) : (
                       <Upload className="h-3.5 w-3.5" />
                     )}
-                    {parsingPdf ? "Extracting..." : "Upload PDF / Image / Text"}
+                    {parsingPdf ? "Extracting..." : "Upload File (PDF / Image)"}
                   </button>
                 </div>
               </div>
@@ -741,7 +741,7 @@ export default function CheckWorkspacePage() {
                     className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-blue-900 px-5 py-2 text-xs font-semibold text-white shadow-xs transition hover:bg-blue-800 disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     <Sparkles className="h-3.5 w-3.5" />
-                    Compare 2 Models
+                    Run Verification
                   </button>
                 </div>
               </div>
@@ -816,17 +816,17 @@ export default function CheckWorkspacePage() {
                       },
                       {
                         id: "math-proofs",
-                        label: `Math & Unit Proofs (${report.mathChecks?.length ?? 0})`,
+                        label: `Math Proofs (${report.mathChecks?.length ?? 0})`,
                         icon: Calculator,
                       },
                       {
                         id: "sources",
-                        label: `Academic Sources (${report.citations.length})`,
+                        label: `Sources (${report.citations.length})`,
                         icon: CheckCircle2,
                       },
                       {
                         id: "side-by-side",
-                        label: "Model Diff (2 Models)",
+                        label: "Model Diff",
                         icon: Columns2,
                       },
                     ] as const

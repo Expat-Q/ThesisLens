@@ -40,26 +40,22 @@ export default function HomePage() {
       </header>
 
       {/* Hero */}
-      <section className="mx-auto max-w-6xl px-6 pb-20 pt-16 md:pt-24">
-        <div className="grid items-center gap-12 lg:grid-cols-12">
+      <section className="mx-auto max-w-6xl px-5 pb-16 pt-12 sm:px-6 md:pb-24 md:pt-20">
+        <div className="grid items-center gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-7">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-medium text-blue-900">
               <Sparkles className="h-3.5 w-3.5" />
-              Independent Academic &amp; Claim Verification Engine
+              Academic &amp; Claim Verification Engine
             </div>
-            <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
+            <h1 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-5xl">
               Verify math, units, and citations{" "}
               <span className="text-blue-900">before you submit.</span>
             </h1>
-            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-slate-600">
-              Every semester, students and researchers lose marks and face desk rejections
-              for the exact same hidden reasons: an AI derivation that skipped a boundary
-              assumption, a silent SI unit slip, or a real DOI paired with a claim the
-              paper never made. Upload a PDF, photo/screenshot, or draft—ThesisLens runs
-              deterministic{" "}
-              <span className="font-medium text-slate-800">mathjs</span> unit proofs and{" "}
-              <span className="font-medium text-slate-800">OpenAlex abstract entailment</span>{" "}
-              before you submit.
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
+              Students and researchers lose marks every semester to skipped assumptions,
+              SI unit slips, and misattributed citations. Upload a draft, PDF, or photo—ThesisLens
+              runs deterministic <span className="font-medium text-slate-800">mathjs</span> proofs
+              and <span className="font-medium text-slate-800">OpenAlex</span> abstract checks before you submit.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -141,12 +137,12 @@ export default function HomePage() {
                 <ShieldAlert className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-lg font-semibold text-slate-900">
-                01 · Deterministic Unit &amp; Math Errors
+                01 · Unit &amp; Math Slips
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                Two LLMs can agree on a wrong unit conversion. Our{" "}
-                <code className="font-mono text-xs">mathjs</code> engine evaluates
-                equations and SI dimensions deterministically to catch unit and numeric slips.
+                Two LLMs can agree on a wrong calculation.{" "}
+                <code className="font-mono text-xs">mathjs</code> checks equations and SI
+                units deterministically.
               </p>
             </div>
 
@@ -155,11 +151,11 @@ export default function HomePage() {
                 <FileSearch className="h-5 w-5" />
               </div>
               <h3 className="mt-4 text-lg font-semibold text-slate-900">
-                02 · Ghost &amp; Misattributed Citations
+                02 · Ghost Citations
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                Existence isn&apos;t enough. We reconstruct OpenAlex CC0 abstracts and
-                query arXiv &amp; Crossref to check whether the cited paper actually supports your claim.
+                We reconstruct OpenAlex abstracts and query arXiv &amp; Crossref to check
+                whether the cited paper actually supports your claim.
               </p>
             </div>
 
@@ -171,8 +167,8 @@ export default function HomePage() {
                 03 · Missing Rubric Steps
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-600">
-                Cross-check derivations against your marking rubric to flag omitted
-                boundary conditions, method-mark gaps, and line-level fixes before submitting.
+                Audit derivations against your marking rubric to catch omitted assumptions
+                and method-mark gaps early.
               </p>
             </div>
           </div>
