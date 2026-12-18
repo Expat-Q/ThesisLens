@@ -1,7 +1,10 @@
 # ThesisLens
 
-> **Independent Academic & Claim Verification Engine**  
+> **Catch wrong AI math and fake citations before submitting.**  
 > Built fresh for **Zura Hack: Beta Edition** (Track 01: AI & Agents).
+>
+> - **Live App:** https://thesislens.expatq.lol/
+> - **Demo Video:** https://x.com/ExpatQ3/status/2133830967924076884
 
 ## The Story & Problem
 Across university departments and research labs, students and researchers have recorded the same recurring failures when relying on standard AI assistants:
